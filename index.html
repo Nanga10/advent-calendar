@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advent Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header>
+    <p class="eyebrow" id="eyebrow"></p>
+    <h1>Advent Calendar</h1>
+    <div class="ornament">♥</div>
+    <p id="countdown" class="countdown"></p>
+  </header>
+
+  <main>
+    <div id="calendar" class="calendar" aria-label="Advent calendar doors"></div>
+  </main>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog">
+      <button class="close" aria-label="Close">×</button>
+    </form>
+    <div class="modal-day" id="modalDay"></div>
+    <div class="modal-emoji" id="modalEmoji"></div>
+    <h2 id="modalTitle"></h2>
+    <p id="modalBody"></p>
+    <div id="modalExtra"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="days.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
